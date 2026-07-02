@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Edu Enterprise — Fashion & Footwear</title>
+<meta name="description" content="Edu Enterprise The blessed — quality clothes and shoes. Shop now and pay via M-Pesa Till 6284911.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --forest:#1F3A2E;
+  --forest-deep:#142822;
+  --gold:#D9A441;
+  --amber:#E07B2A;
+  --cream:#F4F6F8;
+  --card:#FFFFFF;
+  --clay:#E4E9EE;
+  --ink:#141414;
+  --muted:#6B7280;
+  --price:#1a5e3a;
+  --blue-nav:#1a3c8f;
+  --error:#B23A2E;
+  --bottom-h:64px;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:'Inter',sans-serif;
+  background:var(--cream);
+  color:var(--ink);
+  padding-bottom:var(--bottom-h);
+  min-height:100vh;
+}
+a{color:inherit;text-decoration:none;}
+img{max-width:100%;display:block;}
+button{font-family:inherit;cursor:pointer;}
+
+/* ============ TOP HEADER ============ */
+.topbar{background:var(--forest-deep);color:#c5d5c0;font-size:8px;display:none;}
+.topbar .inner{max-width:1200px;margin:0 auto;padding:0 16px;display:flex;justify-content:space-between;align-items:center;height:34px;}
+.topbar a:hover{color:var(--gold);}
+
+header.main{
+  background:#fff;
+  border-bottom:1px solid var(--clay);
+  position:sticky;top:0;z-index:50;
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;padding:0 16px;
+  display:flex;align-items:center;justify-content:space-between;height:62px;gap:12px;
+}
+.logo-area{display:flex;align-items:center;gap:6px;}
+.logo-initial{
+  width:40px;height:40px;border-radius:10px;
+  background:var(--forest);color:var(--gold);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Fraunces',serif;font-weight:900;font-size:22px;
+  flex-shrink:0;
+}
+.logo-text{font-family:'Fraunces',serif;font-weight:700;font-size:12px;line-height:1.15;}
+.logo-text .sub{font-family:'Inter',sans-serif;font-weight:500;font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;}
+.header-actions{display:flex;align-items:center;gap:12px;}
+.wa-btn{
+  width:42px;height:42px;border-radius:50%;
+  background:#25D366;display:flex;align-items:center;justify-content:center;
+  flex-shrink:0;
+}
+.wa-btn svg{display:block;}
+.cart-btn{
+  background:none;border:none;color:var(--forest);
+  display:flex;align-items:center;gap:5px;font-weight:700;font-size:13px;position:relative;
+}
+.cart-badge{
+  background:var(--amber);color:#fff;border-radius:50%;
+  width:19px;height:19px;font-size:10px;display:flex;align-items:center;justify-content:center;
+  font-weight:700;position:absolute;top:-8px;right:-10px;
+}
+.search-bar{
+  flex:1;max-width:380px;position:relative;
+}
+.search-bar input{
+  width:100%;border:1.5px solid var(--clay);border-radius:22px;
+  padding:9px 16px 9px 38px;font-size:14px;font-family:'Inter',sans-serif;background:#f9fafc;
+}
+.search-bar input:focus{outline:none;border-color:var(--forest);}
+.search-bar .sicon{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--muted);}
+
+/* ============ PAGE TITLE BAR ============ */
+.page-title-bar{
+  background:#fff;border-bottom:1px solid var(--clay);
+  padding:14px 16px;display:flex;align-items:center;justify-content:space-between;
+  max-width:1200px;margin:0 auto;
+}
+.page-title-bar h2{font-size:20px;font-weight:800;letter-spacing:-.01em;}
+.page-title-bar .count{font-size:13px;color:var(--muted);margin-top:2px;}
+.back-home{color:var(--blue-nav);font-size:14px;font-weight:700;display:flex;align-items:center;gap:4px;white-space:nowrap;}
+.back-home:hover{text-decoration:underline;}
+
+/* ============ HERO (home view only) ============ */
+.hero {
+  background: linear-gradient(135deg, var(--forest-deep) 0%, #2a5240 100%);
+  color: #fff;
+  /* 1. Reduce top and bottom padding significantly */
+  padding: 16px 16px 14px; 
+}
+.hero .eyebrow {
+  font-size: 8px;
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  color: var(--gold);
+  font-weight: 700;
+  /* 2. Shrink spacing below the eyebrow text */
+  margin-bottom: 4px; 
+}
+.hero h1 {
+  font-family: 'Fraunces', serif;
+  /* 3. Make the heading smaller so it takes up fewer lines on phone screens */
+  font-size: 18px; 
+  font-weight: 700;
+  line-height: 1.00;
+  margin-bottom: 3px;
+}
+.hero p {
+  /* 4. Shrink description text slightly and tighten margins */
+  font-size: 12.5px; 
+  color: rgba(255, 255, 255, .78);
+  margin-bottom: 14px;
+  max-width: 480px;
+}
+.hero-stats {
+  display: flex;
+  gap: 16px;
+  /* 5. Bring down spacing for the stat numbers counter */
+  margin-top: 14px; 
+  flex-wrap: wrap;
+}
+
+}
+.btn:hover{transform:translateY(-1px);opacity:.93;}
+.btn-amber{background:var(--amber);color:#fff;}
+.btn-outline{background:transparent;border:1.5px solid rgba(255,255,255,.4);color:#fff;}
+.hero-stats{display:flex;gap:24px;margin-top:24px;flex-wrap:wrap;}
+.hero-stats .stat{border-left:2px solid var(--gold);padding-left:10px;}
+.hero-stats .num{font-family:'Fraunces',serif;font-size:22px;font-weight:700;}
+.hero-stats .lab{font-size:10px;text-transform:uppercase;letter-spacing:.07em;color:rgba(255,255,255,.65);}
+
+/* ============ SECTION WRAPPER ============ */
+.page-wrap{max-width:1200px;margin:0 auto;padding:0 12px;}
+
+/* ============ FILTER CHIPS ============ */
+.filter-row{
+  display:flex;gap:8px;overflow-x:auto;padding:14px 12px;scrollbar-width:none;
+  background:#fff;border-bottom:1px solid var(--clay);position:sticky;top:62px;z-index:40;
+}
+.filter-row::-webkit-scrollbar{display:none;}
+.chip{
+  border:1.5px solid var(--clay);background:#fff;padding:8px 18px;border-radius:22px;
+  font-size:13px;font-weight:600;color:var(--ink);white-space:nowrap;cursor:pointer;
+  transition:background .14s, color .14s, border-color .14s;
+}
+.chip.active,.chip:hover{background:var(--forest);color:#fff;border-color:var(--forest);}
+
+/* ============ PRODUCT GRID — SCREENSHOT STYLE ============ */
+.product-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:12px;
+  padding:14px 0;
+}
+@media(min-width:600px){.product-grid{grid-template-columns:repeat(3,1fr);}}
+@media(min-width:900px){.product-grid{grid-template-columns:repeat(4,1fr);}}
+@media(min-width:1100px){.product-grid{grid-template-columns:repeat(5,1fr);}}
+
+.p-card{
+  background:var(--card);border-radius:14px;overflow:hidden;
+  box-shadow:0 1px 5px rgba(0,0,0,.07);display:flex;flex-direction:column;
+  transition:box-shadow .2s, transform .2s;position:relative;
+}
+.p-card:hover{box-shadow:0 8px 24px rgba(0,0,0,.12);transform:translateY(-2px);}
+
+.sale-badge{
+  position:absolute;top:10px;left:10px;background:var(--amber);color:#fff;
+  font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;
+  padding:3px 9px;border-radius:20px;z-index:2;
+}
+.new-badge{
+  position:absolute;top:10px;left:10px;background:var(--forest);color:#fff;
+  font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;
+  padding:3px 9px;border-radius:20px;z-index:2;
+}
+
+.p-card .thumb{
+  width:100%;aspect-ratio:1/1.1;
+  background:#e8edf2;
+  display:flex;align-items:center;justify-content:center;
+  overflow:hidden;position:relative;
+}
+.p-card .thumb svg{width:55%;height:55%;}
+.p-card .thumb img{width:100%;height:100%;object-fit:cover;}
+
+/* Wishlist icon on card */
+.wish-btn{
+  position:absolute;top:10px;right:10px;width:32px;height:32px;border-radius:50%;
+  background:rgba(255,255,255,.88);border:none;display:flex;align-items:center;justify-content:center;
+  font-size:15px;z-index:3;
+}
+
+.p-card .body{padding:12px 12px 0;}
+.p-card .p-name{
+  font-weight:800;font-size:15px;line-height:1.25;
+  margin-bottom:5px;color:var(--ink);
+}
+.p-card .p-cat{font-size:11px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.05em;margin-bottom:4px;}
+.p-card .p-price{
+  font-weight:800;font-size:16px;color:var(--price);margin-bottom:4px;
+}
+.p-card .p-old{font-size:12px;color:var(--muted);text-decoration:line-through;margin-left:5px;font-weight:500;}
+
+/* Size pills */
+.size-row{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:10px;}
+.size-pill{
+  border:1px solid var(--clay);background:#fff;border-radius:5px;
+  font-size:10px;font-weight:700;padding:3px 7px;cursor:pointer;color:var(--ink);
+}
+.size-pill.sel{background:var(--forest);color:#fff;border-color:var(--forest);}
+
+/* Add to Cart button — matching screenshot amber style */
+.atc-btn{
+  width:100%;padding:13px;border:none;
+  background:var(--amber);color:#fff;
+  font-size:13px;font-weight:800;letter-spacing:.02em;
+  border-radius:0 0 14px 14px;margin-top:auto;
+  transition:background .15s;
+}
+.atc-btn:hover{background:#c56918;}
+.atc-btn.done{background:var(--forest);}
+
+/* ============ TRUST STRIP ============ */
+.trust{background:var(--forest);color:#fff;padding:26px 0;}
+.trust-inner{
+  max-width:1200px;margin:0 auto;padding:0 16px;
+  display:grid;grid-template-columns:repeat(2,1fr);gap:18px;
+}
+@media(min-width:700px){.trust-inner{grid-template-columns:repeat(4,1fr);}}
+.trust-item{display:flex;gap:10px;align-items:flex-start;}
+.trust-icon{font-size:20px;flex-shrink:0;margin-top:2px;}
+.trust-item h4{font-size:13px;font-weight:700;margin-bottom:2px;}
+.trust-item p{font-size:12px;color:rgba(255,255,255,.7);line-height:1.4;}
+
+/* ============ TILL PAYMENT SECTION ============ */
+.till-section{background:#fff;padding:28px 16px;}
+.till-card{
+  max-width:700px;margin:0 auto;
+  border:2px dashed var(--forest);border-radius:14px;overflow:hidden;
+  display:flex;flex-direction:column;
+}
+@media(min-width:600px){.till-card{flex-direction:row;}}
+.till-main{flex:1;padding:22px 22px;border-bottom:2px dashed var(--clay);}
+@media(min-width:600px){.till-main{border-bottom:none;border-right:2px dashed var(--clay);}}
+.till-main .label{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);font-weight:700;margin-bottom:6px;}
+.till-main h3{font-family:'Fraunces',serif;font-size:19px;font-weight:700;margin-bottom:10px;}
+.till-fields{display:flex;gap:22px;flex-wrap:wrap;margin-top:10px;}
+.till-field .fl{font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:700;}
+.till-field .fv{font-family:'Fraunces',serif;font-weight:900;font-size:24px;color:var(--forest);}
+.till-steps{padding:22px;display:flex;flex-direction:column;justify-content:center;gap:6px;min-width:180px;}
+.till-steps .sl{font-size:12px;color:var(--muted);}
+.till-steps strong{color:var(--forest);}
+.till-steps ol{font-size:12px;color:#444;padding-left:16px;margin:6px 0;}
+.till-steps ol li{margin-bottom:4px;}
+
+/* ============ SUPPORT ============ */
+.support-section{background:var(--forest);color:#fff;padding:36px 0;}
+.support-inner{max-width:1200px;margin:0 auto;padding:0 16px;display:grid;gap:32px;}
+@media(min-width:700px){.support-inner{grid-template-columns:1fr 1fr;}}
+.section-tag{font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:var(--gold);font-weight:700;margin-bottom:8px;}
+.section-title{font-family:'Fraunces',serif;font-size:clamp(22px,3.5vw,30px);font-weight:700;margin-bottom:12px;}
+.contact-list{display:flex;flex-direction:column;gap:14px;margin-top:18px;}
+.contact-item{display:flex;gap:12px;align-items:center;font-size:14px;}
+.c-icon{
+  width:38px;height:38px;border-radius:50%;border:1.5px solid var(--gold);
+  display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0;
+}
+.contact-item a{color:#fff;}
+.contact-item a:hover{color:var(--gold);}
+.form-box{background:#fff;color:var(--ink);border-radius:14px;padding:24px;}
+.form-box h3{font-family:'Fraunces',serif;font-size:18px;margin-bottom:4px;}
+.form-box .sub{font-size:13px;color:var(--muted);margin-bottom:18px;}
+.field{margin-bottom:13px;}
+.field label{display:block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin-bottom:5px;color:#444;}
+.field input,.field textarea,.field select{
+  width:100%;border:1.5px solid var(--clay);border-radius:8px;
+  padding:11px 13px;font-family:'Inter',sans-serif;font-size:14px;
+}
+.field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--forest);}
+.form-success{display:none;background:#e3f2e9;color:#1a5e3a;padding:12px;border-radius:8px;font-size:13px;margin-top:10px;}
+
+/* ============ FAQ ============ */
+.faq-section{background:var(--cream);padding:36px 0;}
+.faq-inner{max-width:740px;margin:0 auto;padding:0 16px;}
+details.faq{background:#fff;border-radius:10px;margin-bottom:8px;overflow:hidden;}
+details.faq summary{
+  cursor:pointer;font-weight:700;font-size:15px;padding:16px 18px;
+  list-style:none;display:flex;justify-content:space-between;align-items:center;
+}
+details.faq summary::-webkit-details-marker{display:none;}
+details.faq summary::after{content:"+";font-size:20px;color:var(--amber);font-weight:400;}
+details.faq[open] summary::after{content:"–";}
+details.faq p{padding:0 18px 16px;font-size:14px;color:#555;margin:0;}
+
+/* ============ FOOTER ============ */
+footer{background:var(--forest-deep);color:rgba(255,255,255,.78);padding:40px 0 20px;}
+.foot-inner{max-width:1200px;margin:0 auto;padding:0 16px;}
+.foot-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;}
+@media(min-width:700px){.foot-grid{grid-template-columns:1.5fr 1fr 1fr 1.3fr;}}
+.foot-grid h5{color:#fff;font-size:12px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:12px;}
+.foot-grid ul{list-style:none;display:flex;flex-direction:column;gap:8px;font-size:13px;}
+.foot-grid a:hover{color:var(--gold);}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:30px;padding-top:16px;font-size:12px;color:rgba(255,255,255,.45);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;}
+
+/* ============ BOTTOM NAV ============ */
+.bottom-nav{
+  position:fixed;bottom:0;left:0;right:0;height:var(--bottom-h);
+  background:#fff;border-top:1px solid var(--clay);
+  display:flex;align-items:center;justify-content:space-around;
+  z-index:60;
+}
+.nav-tab{
+  display:flex;flex-direction:column;align-items:center;gap:3px;
+  background:none;border:none;font-family:'Inter',sans-serif;
+  font-size:11px;font-weight:600;color:var(--muted);flex:1;padding:6px 0;
+  position:relative;
+}
+.nav-tab svg{width:24px;height:24px;}
+.nav-tab.active{color:var(--blue-nav);}
+.nav-tab .dot{
+  position:absolute;top:4px;right:calc(50% - 18px);
+  width:6px;height:6px;border-radius:50%;background:var(--blue-nav);display:none;
+}
+.nav-tab.active .dot{display:block;}
+
+/* ============ CART DRAWER ============ */
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:70;opacity:0;pointer-events:none;transition:opacity .25s;}
+.overlay.show{opacity:1;pointer-events:auto;}
+.drawer{
+  position:fixed;top:0;right:-100%;width:100%;max-width:420px;height:100%;
+  background:#fff;z-index:80;display:flex;flex-direction:column;transition:right .28s ease;
+}
+.drawer.show{right:0;}
+.drawer-head{
+  display:flex;justify-content:space-between;align-items:center;padding:18px 18px;
+  border-bottom:1px solid var(--clay);background:var(--forest);color:#fff;
+}
+.drawer-head h3{font-family:'Fraunces',serif;font-size:18px;}
+.drawer-head button{background:none;border:none;color:#fff;font-size:22px;}
+.drawer-body{flex:1;overflow-y:auto;padding:14px 18px;}
+.cart-item{display:flex;gap:12px;padding:14px 0;border-bottom:1px solid var(--clay);}
+.ci-thumb{width:64px;height:64px;border-radius:8px;background:var(--clay);flex-shrink:0;display:flex;align-items:center;justify-content:center;}
+.ci-thumb svg{width:55%;height:55%;}
+.ci-meta{flex:1;}
+.ci-name{font-weight:700;font-size:14px;margin-bottom:2px;}
+.ci-size{font-size:12px;color:var(--muted);}
+.ci-price{font-family:'Fraunces',serif;font-weight:800;color:var(--price);white-space:nowrap;}
+.qty-row{display:flex;align-items:center;gap:8px;margin-top:6px;}
+.qty-row button{width:26px;height:26px;border:1.5px solid var(--clay);background:#fff;border-radius:6px;font-size:14px;font-weight:700;}
+.qty-row span{font-weight:700;min-width:18px;text-align:center;}
+.rm-btn{background:none;border:none;color:var(--error);font-size:12px;margin-top:4px;text-decoration:underline;}
+.empty-cart{text-align:center;padding:60px 0;color:var(--muted);font-size:15px;}
+.drawer-foot{padding:18px;border-top:1px solid var(--clay);}
+.total-row{display:flex;justify-content:space-between;font-family:'Fraunces',serif;font-weight:800;font-size:19px;margin-bottom:14px;}
+.checkout-btn{width:100%;background:var(--forest);color:#fff;border:none;border-radius:10px;padding:14px;font-size:14px;font-weight:800;}
+
+/* ============ CHECKOUT MODAL ============ */
+.modal-bg{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:90;display:none;align-items:center;justify-content:center;padding:16px;}
+.modal-bg.show{display:flex;}
+.modal{background:#fff;max-width:460px;width:100%;border-radius:16px;max-height:90vh;overflow-y:auto;}
+.modal-head{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;border-bottom:1px solid var(--clay);}
+.modal-head h3{font-family:'Fraunces',serif;font-size:19px;}
+.modal-head button{background:none;border:none;font-size:22px;color:var(--muted);}
+.modal-body{padding:20px;}
+.pay-box{background:var(--cream);border:1.5px solid var(--forest);border-radius:10px;padding:16px;margin-bottom:16px;}
+.pay-row{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid var(--clay);}
+.pay-row:last-child{border-bottom:none;}
+.pay-label{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);font-weight:700;}
+.pay-val{font-family:'Fraunces',serif;font-weight:800;font-size:18px;color:var(--forest);}
+.modal-steps{font-size:13px;color:#444;padding-left:18px;margin-bottom:16px;}
+.modal-steps li{margin-bottom:5px;}
+.conf-msg{display:none;background:#e3f2e9;color:#1a5e3a;padding:12px;border-radius:8px;font-size:13px;margin-top:12px;}
+.action-links{display:none;gap:10px;margin-top:10px;}
+.action-links.show{display:flex;}
+.al-btn{
+  flex:1;padding:12px;border-radius:8px;font-size:13px;font-weight:700;text-align:center;
+  border:1.5px solid var(--forest);color:var(--forest);background:#fff;
+}
+.al-btn:hover{background:var(--forest);color:#fff;}
+
+/* WhatsApp float */
+.float-wa{position:fixed;bottom:80px;right:18px;width:54px;height:54px;border-radius:30%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.25);z-index:55;}
+.float-wa:hover{transform:scale(1.00);}
+
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;}}
+</style>
+</head>
+<body>
+
+<!-- Top utility bar () -->
+<div class="topbar" id="topbar" style="display:block;">
+  <div class="inner">
+    <div>Free pickup Within Areas adjacent to Meru University &nbsp;|&nbsp; Fast 24hr dispatch</div>
+    <div>
+      <a href="tel:+254792087548">📞 0792087548/0764087543</a>
+      <a href="mailto:edwardkimathi986@gmail.com">edwardkimathi986@gmail.com</a>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="main">
+  <div class="header-inner">
+    <div class="logo-area">
+      <div class="logo-initial">EE</div>
+      <div class="logo-text">
+        EDU ENTERPRISE THE BLESSED
+        <div class="sub">Fashion &amp; Footwear</div>
+      </div>
+    </div>
+    <div class="search-bar" style="display:none;" id="desktopSearch">
+      <svg class="sicon" width="8" height="8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input type="text" placeholder="Search clothes, shoes…" id="searchInput">
+    </div>
+    <div class="header-actions">
+      <button class="cart-btn" id="openCartBtn" aria-label="Open cart">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="cart-badge" id="cartCount">0</span>
+      </button>
+      <a class="wa-btn" href="https://wa.me/254700000000" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="#fff"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.36 5.07L2 22l5.07-1.32A9.94 9.94 0 0 0 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm0 18a7.9 7.9 0 0 1-4.07-1.12l-.29-.17-3.02.79.8-2.94-.19-.3A7.96 7.96 0 1 1 20 12c0 4.41-3.59 8-8 8zm4.36-5.84c-.24-.12-1.42-.7-1.64-.78-.22-.08-.38-.12-.54.12-.16.24-.62.78-.76.94-.14.16-.28.18-.52.06-.24-.12-1.01-.37-1.92-1.18-.71-.63-1.19-1.41-1.33-1.65-.14-.24-.01-.37.11-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.3-.74-1.78-.19-.46-.39-.4-.54-.4-.14 0-.3-.02-.46-.02s-.42.06-.64.3c-.22.24-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.7 2.6 4.12 3.64.58.25 1.03.4 1.38.51.58.18 1.11.16 1.53.1.47-.07 1.42-.58 1.62-1.14.2-.56.2-1.04.14-1.14-.06-.1-.22-.16-.46-.28z"/></svg>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HOME VIEW -->
+<div id="homeView">
+  <!-- HERO -->
+  <section class="hero">
+    <div style="max-width:1200px;margin:0 auto;">
+      <div class="eyebrow">Luku Safi · Clothes &amp; Shoes</div>
+      <h1>Step out dressed smart, <em>every day.</em></h1>
+      <p>Quality fits for men, ladies &amp; kids. Fair prices and swift services in areas adjavent to Meru University from Kianjai to Kaithe for free.</p>
+      <button> All items will be discounted
+      
+      <div 
+      
+      
+        <button class="btn btn-amber" id="heroShopBtn">Shop Now</button>
+        
+        <div
+ <a></a> 
+ <a href="#supportSection" <button class="btn btn-amber"=>Talk to Us</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><div class="num">5000+</div><div class="lab">Items in stock</div></div>
+        <div class="stat"><div class="num">4.8★</div><div class="lab">Customer rating</div></div>
+        <div class="stat"><div class="num">24hr</div><div class="lab">Dispatch time</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST -->
+  <div class="trust">
+    <div class="trust-inner">
+      <div class="trust-item"><div class="trust-icon">✅</div><div><h4>Genuine Quality</h4><p>Every item checked before dispatch.</p></div></div>
+      <div class="trust-item"><div class="trust-icon">📦</div><div><h4>Fast Dispatch</h4><p>Orders packed and out within 24hrs.</p></div></div>
+      <div class="trust-item"><div class="trust-icon">💳</div><div><h4>M-Pesa Till Pay</h4><p>Direct, safe, zero extra steps.</p></div></div>
+      <div class="trust-item"><div class="trust-icon">💬</div><div><h4>Real Support</h4><p>Call, WhatsApp or email us daily.</p></div></div>
+    </div>
+  </div>
+
+  <!-- Featured Products preview on home -->
+  <div style="background:#fff;padding:24px 0 10px;">
+    <div style="max-width:1200px;margin:0 auto;padding:0 12px;">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;">
+        <div>
+          <div style="font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);font-weight:700;margin-bottom:4px;">New In</div>
+          <div style="font-family:'Fraunces',serif;font-size:20px;font-weight:700;">Featured Picks</div>
+        </div>
+        <button id="homeSeeAllBtn" style="background:none;border:1.5px solid var(--forest);color:var(--forest);border-radius:20px;padding:8px 16px;font-size:13px;font-weight:700;">See All</button>
+      </div>
+      <div class="product-grid" id="homeGrid"></div>
+    </div>
+  </div>
+
+  <!-- TILL PAYMENT -->
+  <div class="till-section" id="paySection">
+    <div style="max-width:1200px;margin:0 auto;margin-bottom:20px;padding:0 4px;">
+      <div style="font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);font-weight:700;margin-bottom:4px;">Payments</div>
+      <div style="font-family:'Fraunces',serif;font-size:20px;font-weight:700;margin-bottom:16px;">Lipa na M-Pesa</div>
+    </div>
+    <div class="till-card">
+      <div class="till-main">
+        <div class="label">Lipa na M-Pesa · Buy Goods</div>
+        <h3>Pay directly to our Till — safe &amp; instant</h3>
+        <div class="till-fields">
+          <div class="till-field"><div class="fl">Till Number</div><div class="fv">6284911</div></div>
+          <div class="till-field"><div class="fl">Till Name</div><div class="fv" style="font-size:18px;">Edward Kimathi</div></div>
+        </div>
+      </div>
+      <div class="till-steps">
+        <div class="sl">After paying, send your confirmation to:</div>
+        <strong>0792087548/0764087543</strong> <div class="sl">or</div>
+        <strong style="word-break:break-all;">edwardkimathi986@gmail.com</strong>
+        <ol style="margin-top:10px;">
+          <li>Open M-Pesa → Lipa na M-Pesa</li>
+          <li>Buy Goods → Till <strong>6284911</strong></li>
+          <li>Enter amount, confirm with PIN</li>
+          <li>Send us the confirmation message</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <!-- SUPPORT -->
+  <section class="support-section" id="supportSection">
+    <div class="support-inner">
+      <div>
+        <div class="section-tag">Customer Support</div>
+        <div class="section-title" style="color:#fff;">We're here to help, every day</div>
+        <p style="color:rgba(255,255,255,.75);font-size:14px;max-width:400px;">Questions on sizing, orders or feedback? A real person replies.</p>
+        <div class="contact-list">
+          <div class="contact-item"><span class="c-icon">📞</span><a href="tel:+254792087548/0764087543">0792087548/0764087543 — Call / WhatsApp</a></div>
+          <div class="contact-item"><span class="c-icon">✉️</span><a href="mailto:edwardkimathi986@gmail.com">edwardkimathi986@gmail.com</a></div>
+          <div class="contact-item"><span class="c-icon">📍</span><span>Nchiru CBD, Kianjai to Kaithe — pickup by arrangement</span></div>
+          <div class="contact-item"><span class="c-icon">🕐</span><span>Daily 8:00 AM – 8:00 PM</span></div>
+        </div>
+      </div>
+      <div class="form-box">
+        <h3>Send us a message</h3>
+        <p class="sub">For orders, sizing help, or feedback — we'll reply fast.</p>
+        <form id="feedbackForm">
+          <div class="field"><label>Your name</label><input type="text" id="fbName" required></div>
+          <div class="field"><label>Phone or email</label><input type="text" id="fbContact" required placeholder="07XX XXX XXX or email"></div>
+          <div class="field"><label>Message type</label>
+            <select id="fbType"><option>Order question</option><option>Sizing help</option><option>Feedback</option><option>Other</option></select>
+          </div>
+          <div class="field"><label>Message</label><textarea id="fbMsg" rows="3" required></textarea></div>
+          <button type="submit" class="btn btn-amber" style="width:100%;border-radius:8px;">Send Message</button>
+          <div class="form-success" id="fbSuccess"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq-section">
+    <div class="faq-inner">
+      <div style="font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);font-weight:700;margin-bottom:6px;">Good to Know</div>
+      <div style="font-family:'Fraunces',serif;font-size:22px;font-weight:700;margin-bottom:18px;">Frequently Asked Questions</div>
+      <details class="faq" open><summary>How do I pay for my order?</summary><p>Use M-Pesa → Lipa na M-Pesa → Buy Goods, Till Number <strongbold>6284911</strong> (Edward Kimathi). After paying, send your M-Pesa confirmation to 0792087548/0764087543 or edwardkimathi986@gmail.com.</p></details>
+      <details class="faq"><summary>How fast will I get my order?</summary><p>Nchiru orders are ready within 24 hours of payment confirmation. Outside Meru county, 24hrs–72hrs via courier.</p></details>
+      <details class="faq"><summary>Can I exchange a size?</summary><p>Yes — unworn items with tags can be exchanged within 3 days. WhatsApp or email us to arrange.</p></details>
+      <details class="faq"><summary>Do you have a physical shop?</summary><p>Yes, we have a physical shop at Nchiru opposite Meru University main gate behind The filling station,Kianjai beside PetroCan filling station and also we operate as a pickup-and-delivery service from Kianjai to Kaithe. Contact us for pickup. Details after ordering.</p></details>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="foot-inner">
+      <div class="foot-grid">
+        <div>
+          <h5>Edu Enterprise The Blessed</h5>
+          <p style="font-size:13px;color:rgba(255,255,255,.6);max-width:240px;">Quality clothes and shoes for everyday Nairobi life. Simple shopping, simple M-Pesa payment.</p>
+        </div>
+        <div>
+          <h5>Shop</h5>
+          <ul><li><a href="#" id="footShopAll">All Products</a></li><li><a href="#" id="footClothing">Clothing</a></li><li><a href="#" id="footShoes">Shoes</a></li><li><a href="#" id="footSale">Sale</a></li></ul>
+        </div>
+        <div>
+          <h5>Support</h5>
+          <ul><li><a href="#supportSection">Contact Us</a></li><li><a href="#paySection">How to Pay</a></li><li><a href="mailto:edwardkimathi986@gmail.com">Feedback</a></li></ul>
+        </div>
+        <div>
+          <h5>Pay via M-Pesa</h5>
+          <ul>
+            <li>Till: <strong style="color:var(--gold);">6284911</strong></li>
+            <li>Name: <strong style="color:var(--gold);">Edward Kimathi</strong></li>
+            <li><a href="mailto:edwardkimathi986@gmail.com">edwardkimathi986@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <div>© <span id="yr"></span> Edu Enterprise. All rights reserved.</div>
+        <div>Made with ❤ for Kenyan shoppers.</div>
+      </div>
+    </div>
+  </footer>
+</div><!-- /homeView -->
+
+<!-- SHOP VIEW -->
+<div id="shopView" style="display:none;">
+  <div style="max-width:1200px;margin:0 auto;padding:14px 16px;display:flex;align-items:baseline;justify-content:space-between;background:#fff;border-bottom:1px solid var(--clay);">
+    <div>
+      <div style="font-size:20px;font-weight:800;">All Products</div>
+      <div style="font-size:13px;color:var(--muted);margin-top:2px;" id="itemCountLabel">0 items found</div>
+    </div>
+    <button id="backHomeBtn" style="color:var(--blue-nav);font-size:14px;font-weight:700;background:none;border:none;display:flex;align-items:center;gap:3px;">← Back Home</button>
+  </div>
+  <div class="filter-row" id="filterRow">
+    <button class="chip active" data-filter="all">All</button>
+    <button class="chip" data-filter="clothing">Clothing</button>
+    <button class="chip" data-filter="shoes">Shoes</button>
+    <button class="chip" data-filter="sale">On Sale</button>
+    <button class="chip" data-filter="new">New Arrivals</button>
+  </div>
+  <div class="page-wrap" style="padding-top:14px;padding-bottom:20px;">
+    <div class="product-grid" id="shopGrid"></div>
+  </div>
+</div>
+
+</main>
+
+<!-- BOTTOM NAV -->
+<nav class="bottom-nav">
+  <button class="nav-tab active" id="navHome">
+    <div class="dot"></div>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+    Home
+  </button>
+  <button class="nav-tab" id="navShop">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+    Shop
+  </button>
+  <button class="nav-tab" id="navCart">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+    Cart
+  </button>
+</nav>
+
+<!-- WhatsApp float -->
+<a class="float-wa" href="https://wa.me/254700000000" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.36 5.07L2 22l5.07-1.32A9.94 9.94 0 0 0 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm0 18a7.9 7.9 0 0 1-4.07-1.12l-.29-.17-3.02.79.8-2.94-.19-.3A7.96 7.96 0 1 1 20 12c0 4.41-3.59 8-8 8zm4.36-5.84c-.24-.12-1.42-.7-1.64-.78-.22-.08-.38-.12-.54.12-.16.24-.62.78-.76.94-.14.16-.28.18-.52.06-.24-.12-1.01-.37-1.92-1.18-.71-.63-1.19-1.41-1.33-1.65-.14-.24-.01-.37.11-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.3-.74-1.78-.19-.46-.39-.4-.54-.4-.14 0-.3-.02-.46-.02s-.42.06-.64.3c-.22.24-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.7 2.6 4.12 3.64.58.25 1.03.4 1.38.51.58.18 1.11.16 1.53.1.47-.07 1.42-.58 1.62-1.14.2-.56.2-1.04.14-1.14-.06-.1-.22-.16-.46-.28z"/></svg>
+</a>
+
+<!-- Overlay -->
+<div class="overlay" id="overlay"></div>
+
+<!-- CART DRAWER -->
+<aside class="drawer" id="cartDrawer" role="dialog" aria-label="Shopping cart">
+  <div class="drawer-head">
+    <h3>Your Cart</h3>
+    <button id="closeCartBtn">✕</button>
+  </div>
+  <div class="drawer-body" id="cartBody"></div>
+  <div class="drawer-foot">
+    <div class="total-row"><span>Total</span><span id="cartTotal">KES 0</span></div>
+    <button class="checkout-btn" id="checkoutBtn">Checkout via M-Pesa Till</button>
+  </div>
+</aside>
+
+<!-- CHECKOUT MODAL -->
+<div class="modal-bg" id="modalBg">
+  <div class="modal">
+    <div class="modal-head">
+      <h3>Complete Payment</h3>
+      <button id="closeModalBtn">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="pay-box">
+        <div class="pay-row"><span class="pay-label">Till Number</span><span class="pay-val">6284911</span></div>
+        <div class="pay-row"><span class="pay-label">Till Name</span><span class="pay-val" style="font-size:16px;">Edward Kimathi</span></div>
+        <div class="pay-row"><span class="pay-label">Amount Due</span><span class="pay-val" id="modalAmount">KES 0</span></div>
+      </div>
+      <ol class="modal-steps">
+        <li>M-Pesa → Lipa na M-Pesa → Buy Goods and Services</li>
+        <li>Enter Till <strong>6284911</strong> and the amount above</li>
+        <li>Confirm with your M-Pesa PIN</li>
+        <li>Send the confirmation to <strong>0700 000 000</strong> or <strong>edwardkimathi986@gmail.com</strong></li>
+      </ol>
+      <div class="field"><label>Your full name</label><input type="text" id="custName" placeholder="e.g. Jane Wanjiru"></div>
+      <div class="field"><label>Phone number</label><input type="text" id="custPhone" placeholder="07XX XXX XXX"></div>
+      <button class="btn btn-amber" id="confirmBtn" style="width:100%;border-radius:8px;">I've Paid — Notify Edu Enterprise</button>
+      <div class="conf-msg" id="confMsg">Ready! Tap a button below to send your payment confirmation.</div>
+      <div class="action-links" id="actionLinks">
+        <a class="al-btn" id="waLink" target="_blank">Open WhatsApp</a>
+        <a class="al-btn" id="emailLink">Open Email</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+/* ======= PRODUCTS ======= */
+const PRODUCTS = [
+  {id:1,  name:"Mummy Jeans",           cat:"clothing", price:450,  oldPrice:null, sale:false, isNew:true,  sizes:["8","10","12","14"],       icon:"pants"},
+  {id:2,  name:"Men Jeans",             cat:"clothing", price:450,  oldPrice:600, sale:false, isNew:true,  sizes:["30","32","34","36"],      icon:"pants"},
+  {id:3,  name:"Denim Jacket",          cat:"clothing", price:700, oldPrice:900, sale:true,  isNew:false, sizes:["S","M","L","XL"],         icon:"jacket"},
+  {id:4,  name:"Knit Sweaters",         cat:"clothing", price:270,  oldPrice:350, sale:false, isNew:true,  sizes:["S","M","L"],              icon:"shirt"},
+  {id:5,  name:"Ankara Print Dress",    cat:"clothing", price:400, oldPrice:480, sale:true,  isNew:false, sizes:["S","M","L"],              icon:"dress"},
+  {id:6,  name:"Classic Oxford Shirt",  cat:"clothing", price:500,  oldPrice:null, sale:false, isNew:false, sizes:["S","M","L","XL"],         icon:"shirt"},
+  {id:7,  name:"Pleated Maxi Skirt",    cat:"clothing", price:300,  oldPrice:null, sale:false, isNew:true,  sizes:["S","M","L"],              icon:"dress"},
+  {id:8,  name:"Slim Fit Chinos",       cat:"clothing", price:480,  oldPrice:520, sale:true,  isNew:false, sizes:["30","32","34","36"],      icon:"pants"},
+  {id:9,  name:"Men's Leather Loafers", cat:"shoes",    price:700, oldPrice:null, sale:false, isNew:false, sizes:["40","41","42","43","44"], icon:"shoe"},
+  {id:10, name:"Women's Block Heels",   cat:"shoes",    price:900, oldPrice:1100, sale:true,  isNew:false, sizes:["37","38","39","40"],      icon:"heel"},
+  {id:11, name:"ladies heels",        cat:"shoes",    price:800, oldPrice:1100, sale:false, isNew:true,  sizes:["37","38","39","40","41","42"], icon:"sneaker"},
+  {id:12, name:"Sport shoe",   cat:"shoes",    price:650, oldPrice:800, sale:true,  isNew:false, sizes:["40","41","42","43"],      icon:"boot"},
+  {id:13, name:"Kids Canvas Sneakers",  cat:"shoes",    price:350,  oldPrice:null, sale:false, isNew:true,  sizes:["28","30","32","34"],      icon:"sneaker"},
+  {id:14, name:"Strappy Sandals",       cat:"shoes",    price:750,  oldPrice:800, sale:false, isNew:false, sizes:["37","38","39","40"],      icon:"sandal"},
+  {id:15, name:"Cotton Polo Tee",       cat:"clothing", price:580,  oldPrice:null, sale:false, isNew:false, sizes:["S","M","L","XL"],         icon:"shirt"},
+  {id:16, name:"Thrift Airmax",       cat:"shoes",    price:750, oldPrice:900, sale:true,  isNew:true,  sizes:["38","39","40","41","42"], icon:"sneaker"},
+  {id:17, name:"Linen Wide Trousers",   cat:"clothing", price:450, oldPrice:600, sale:false, isNew:true,  sizes:["S","M","L","XL"],         icon:"pants"},
+];
+
+const ICONS = {
+  shirt: `<svg viewBox="0 0 24 24" fill="none" stroke="#1F3A2E" stroke-width="1.3"><path d="M8 3l4 2 4-2 4 4-3 3v11H7V10L4 7z" stroke-linejoin="round"/></svg>`,
+  pants: `<svg viewBox="0 0 24 24" fill="none" stroke="#1F3A2E" stroke-width="1.3"><path d="M6 2h12l1 7-2 13h-3l-1-10-1 10H9L7 9z" stroke-linejoin="round"/></svg>`,
+  dress: `<svg viewBox="0 0 24 24" fill="none" stroke="#1F3A2E" stroke-width="1.3"><path d="M9 2h6l1 4-2 2 4 14H6L10 8 8 6z" stroke-linejoin="round"/></svg>`,
+  jacket:`<svg viewBox="0 0 24 24" fill="none" stroke="#1F3A2E" stroke-width="1.3"><path d="M8 3l4 2 4-2 5 5-3 3v10H6V11L3 8z" stroke-linejoin="round"/></svg>`,
+  shoe:  `<svg viewBox="0 0 24 24" fill="none" stroke="#1F3A2E" stroke-width="1.3"><path d="M3 17c0-3 2-4 5-6l3-3 2 2 6 2c2 1 2 3 2 5H3z" stroke-linejoin="round"/></svg>`,
+  heel:  `<svg viewBox="0 0 24 24" fill="none" stroke="#1F3A2E" stroke-width="1.3"><path d="M4 16c2-1 6-2 8-2l6-7 2 1-4 8-1 4H4z" stroke-linejoin="round"/></svg>`,
+  sneaker:`<svg viewBox="0 0 24 24" fill="none" stroke="#1F3A2E" stroke-width="1.3"><path d="M2 17c2-2 4-3 7-4l4-4 3 2 6 1c1.5.5 2 2 2 4H2z" stroke-linejoin="round"/></svg>`,
+  boot:  `<svg viewBox="0 0 24 24" fill="none" stroke="#1F3A2E" stroke-width="1.3"><path d="M7 2h6v8l3 2c2 .8 3 2.5 3 5H4V9h3z" stroke-linejoin="round"/></svg>`,
+  sandal:`<svg viewBox="0 0 24 24" fill="none" stroke="#1F3A2E" stroke-width="1.3"><path d="M4 18c0-3 1-4 3-4l1-3h8l1 3c2 0 3 1 3 4H4z" stroke-linejoin="round"/><path d="M9 11V6M15 11V6" stroke-linecap="round"/></svg>`
+};
+
+function fmt(n){ return "KES " + n.toLocaleString(); }
+const selSizes = {};
+
+function buildCard(p){
+  const badge = p.sale ? `<span class="sale-badge">Sale</span>` : p.isNew ? `<span class="new-badge">New</span>` : '';
+  const oldP = p.oldPrice ? `<span class="p-old">${fmt(p.oldPrice)}</span>` : '';
+  const sizePills = p.sizes.map((s,i)=>`<button type="button" class="size-pill${i===0?' sel':''}" data-size="${s}" data-id="${p.id}">${s}</button>`).join('');
+  if(!selSizes[p.id]) selSizes[p.id] = p.sizes[0];
+  return `
+    <div class="p-card" data-id="${p.id}">
+      ${badge}
+      <div class="thumb">${ICONS[p.icon]}</div>
+      <div class="body">
+        <div class="p-name">${p.name}</div>
+        <div class="p-price">${fmt(p.price)}${oldP}</div>
+        <div class="size-row">${sizePills}</div>
+      </div>
+      <button class="atc-btn" data-id="${p.id}">Add to Cart</button>
+    </div>
+  `;
+}
+
+/* ======= GRIDS ======= */
+const homeGrid = document.getElementById('homeGrid');
+const shopGrid = document.getElementById('shopGrid');
+
+// Featured (first 6)
+homeGrid.innerHTML = PRODUCTS.slice(0,6).map(buildCard).join('');
+
+let activeFilter = 'all';
+function renderShopGrid(){
+  const list = PRODUCTS.filter(p=>{
+    if(activeFilter==='all') return true;
+    if(activeFilter==='sale') return p.sale;
+    if(activeFilter==='new') return p.isNew;
+    return p.cat===activeFilter;
+  });
+  document.getElementById('itemCountLabel').textContent = list.length + ' items found';
+  shopGrid.innerHTML = list.map(buildCard).join('');
+}
+renderShopGrid();
+
+/* Handle size pill clicks & add-to-cart for both grids */
+function handleGridClick(e, gridEl){
+  const pill = e.target.closest('.size-pill');
+  if(pill){
+    const id = pill.dataset.id;
+    gridEl.querySelectorAll(`.size-pill[data-id="${id}"]`).forEach(b=>b.classList.remove('sel'));
+    pill.classList.add('sel');
+    selSizes[id] = pill.dataset.size;
+    return;
+  }
+  const atc = e.target.closest('.atc-btn');
+  if(atc){
+    const id = parseInt(atc.dataset.id);
+    const p = PRODUCTS.find(x=>x.id===id);
+    addToCart(p, selSizes[id]||p.sizes[0]);
+    atc.textContent = 'Added ✓';
+    atc.classList.add('done');
+    setTimeout(()=>{ atc.textContent='Add to Cart'; atc.classList.remove('done'); }, 1300);
+  }
+}
+homeGrid.addEventListener('click', e=>handleGridClick(e,homeGrid));
+shopGrid.addEventListener('click', e=>handleGridClick(e,shopGrid));
+
+/* ======= FILTER ======= */
+document.getElementById('filterRow').addEventListener('click', e=>{
+  const chip = e.target.closest('.chip');
+  if(!chip) return;
+  document.querySelectorAll('.chip').forEach(c=>c.classList.remove('active'));
+  chip.classList.add('active');
+  activeFilter = chip.dataset.filter;
+  renderShopGrid();
+});
+
+/* ======= NAVIGATION ======= */
+const homeView = document.getElementById('homeView');
+const shopView = document.getElementById('shopView');
+const navHome = document.getElementById('navHome');
+const navShop = document.getElementById('navShop');
+const navCart = document.getElementById('navCart');
+
+function showHome(){
+  homeView.style.display='';
+  shopView.style.display='none';
+  navHome.classList.add('active'); navShop.classList.remove('active'); navCart.classList.remove('active');
+}
+function showShop(filter){
+  homeView.style.display='none';
+  shopView.style.display='';
+  navShop.classList.add('active'); navHome.classList.remove('active'); navCart.classList.remove('active');
+  if(filter){
+    document.querySelectorAll('.chip').forEach(c=>{c.classList.remove('active');if(c.dataset.filter===filter)c.classList.add('active');});
+    activeFilter=filter;
+    renderShopGrid();
+  }
+  shopView.scrollIntoView({behavior:'smooth',block:'start'});
+}
+
+navHome.addEventListener('click', showHome);
+navShop.addEventListener('click', ()=>showShop('all'));
+navCart.addEventListener('click', openCart);
+document.getElementById('heroShopBtn').addEventListener('click', ()=>showShop('all'));
+document.getElementById('homeSeeAllBtn').addEventListener('click', ()=>showShop('all'));
+document.getElementById('backHomeBtn').addEventListener('click', showHome);
+
+// Footer links
+document.getElementById('footShopAll').addEventListener('click', e=>{e.preventDefault();showShop('all');});
+document.getElementById('footClothing').addEventListener('click', e=>{e.preventDefault();showShop('clothing');});
+document.getElementById('footShoes').addEventListener('click', e=>{e.preventDefault();showShop('shoes');});
+document.getElementById('footSale').addEventListener('click', e=>{e.preventDefault();showShop('sale');});
+
+/* ======= CART ======= */
+let cart = [];
+
+function addToCart(p, size){
+  const ex = cart.find(c=>c.id===p.id&&c.size===size);
+  if(ex){ ex.qty++; } else { cart.push({id:p.id,name:p.name,price:p.price,size,qty:1,icon:p.icon}); }
+  renderCart();
+}
+
+function renderCart(){
+  const count = cart.reduce((s,c)=>s+c.qty,0);
+  const total = cart.reduce((s,c)=>s+c.price*c.qty,0);
+  document.getElementById('cartCount').textContent = count;
+  document.getElementById('cartTotal').textContent = fmt(total);
+  const body = document.getElementById('cartBody');
+  if(cart.length===0){
+    body.innerHTML='<div class="empty-cart">🛍 Your cart is empty.<br><br>Add some items to get started!</div>';
+  } else {
+    body.innerHTML = cart.map((c,i)=>`
+      <div class="cart-item">
+        <div class="ci-thumb">${ICONS[c.icon]}</div>
+        <div class="ci-meta">
+          <div class="ci-name">${c.name}</div>
+          <div class="ci-size">Size: ${c.size}</div>
+          <div class="qty-row">
+            <button data-act="dec" data-i="${i}">−</button>
+            <span>${c.qty}</span>
+            <button data-act="inc" data-i="${i}">+</button>
+          </div>
+          <button class="rm-btn" data-act="rm" data-i="${i}">Remove</button>
+        </div>
+        <div class="ci-price">${fmt(c.price*c.qty)}</div>
+      </div>
+    `).join('');
+  }
+}
+renderCart();
+
+document.getElementById('cartBody').addEventListener('click', e=>{
+  const btn = e.target.closest('[data-act]');
+  if(!btn) return;
+  const i = parseInt(btn.dataset.i);
+  if(btn.dataset.act==='inc') cart[i].qty++;
+  if(btn.dataset.act==='dec'){ cart[i].qty--; if(cart[i].qty<=0) cart.splice(i,1); }
+  if(btn.dataset.act==='rm') cart.splice(i,1);
+  renderCart();
+});
+
+/* ======= CART DRAWER ======= */
+const overlay = document.getElementById('overlay');
+const drawer = document.getElementById('cartDrawer');
+function openCart(){ drawer.classList.add('show'); overlay.classList.add('show'); }
+function closeCart(){ drawer.classList.remove('show'); overlay.classList.remove('show'); }
+document.getElementById('openCartBtn').addEventListener('click', openCart);
+document.getElementById('closeCartBtn').addEventListener('click', closeCart);
+overlay.addEventListener('click', ()=>{ closeCart(); closeModal(); });
+
+/* ======= CHECKOUT MODAL ======= */
+const modalBg = document.getElementById('modalBg');
+function openModal(){
+  if(cart.length===0){ alert('Your cart is empty. Add an item first.'); return; }
+  const total = cart.reduce((s,c)=>s+c.price*c.qty,0);
+  document.getElementById('modalAmount').textContent = fmt(total);
+  document.getElementById('confMsg').style.display='none';
+  document.getElementById('actionLinks').classList.remove('show');
+  modalBg.classList.add('show');
+}
+function closeModal(){ modalBg.classList.remove('show'); }
+document.getElementById('checkoutBtn').addEventListener('click', ()=>{ closeCart(); openModal(); });
+document.getElementById('closeModalBtn').addEventListener('click', closeModal);
+
+document.getElementById('confirmBtn').addEventListener('click', ()=>{
+  const name = document.getElementById('custName').value.trim();
+  const phone = document.getElementById('custPhone').value.trim();
+  if(!name||!phone){ alert('Please enter your name and phone number.'); return; }
+  const total = cart.reduce((s,c)=>s+c.price*c.qty,0);
+  const items = cart.map(c=>`${c.qty}x ${c.name} (Size ${c.size})`).join(', ');
+  const msg = `Hello Edu Enterprise, I am ${name} (${phone}). I have paid KES ${total} via Till 6284911 for: ${items}. Please confirm my order.`;
+  document.getElementById('waLink').href = `https://wa.me/254764087543/254792087548?text=${encodeURIComponent(msg)}`;
+  document.getElementById('emailLink').href = `mailto:edwardkimathi986@gmail.com?subject=${encodeURIComponent('Order Payment - '+name)}&body=${encodeURIComponent(msg)}`;
+  document.getElementById('confMsg').style.display='block';
+  document.getElementById('actionLinks').classList.add('show');
+});
+
+/* ======= FEEDBACK FORM ======= */
+document.getElementById('feedbackForm').addEventListener('submit', e=>{
+  e.preventDefault();
+  const name = document.getElementById('fbName').value.trim();
+  const contact = document.getElementById('fbContact').value.trim();
+  const type = document.getElementById('fbType').value;
+  const msg = document.getElementById('fbMsg').value.trim();
+  const body = `Name: ${name}\nContact: ${contact}\nType: ${type}\n\nMessage:\n${msg}`;
+  const link = `mailto:edwardkimathi986@gmail.com?subject=${encodeURIComponent('Edu Enterprise - '+type)}&body=${encodeURIComponent(body)}`;
+  const el = document.getElementById('fbSuccess');
+  el.style.display='block';
+  el.innerHTML = `Thanks, ${name||'there'}! <a href="${link}" style="color:#1a5e3a;font-weight:700;text-decoration:underline;">Tap here to send your message</a>.`;
+});
+
+/* ======= RESPONSIVE: show search on desktop ======= */
+function checkDesktop(){
+  const isDesktop = window.innerWidth >= 700;
+  document.getElementById('desktopSearch').style.display = isDesktop ? '' : 'none';
+}
+checkDesktop();
+window.addEventListener('resize', checkDesktop);
+
+document.addEventListener('keydown', e=>{ if(e.key==='Escape'){ closeCart(); closeModal(); } });
+</script>
+</body>
+</html>
